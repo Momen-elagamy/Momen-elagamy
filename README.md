@@ -50,7 +50,7 @@ I build Django/DRF services where correctness under concurrency matters, and wri
 | **[Smart Task Manager](https://github.com/Momen-elagamy/smart_task_manager)** | Django, DRF, Channels | File upload on a task board closed off with an extension allowlist, a blocklist of executable types and a 10 MB cap enforced at model validation, with tests for the wrong type, an oversized file and another user's attachment. |
 | **[Digital Subscriptions Manager](https://github.com/Momen-elagamy/Digital-Subscriptions-Manager)** | Django, DRF | Per-user isolation: every queryset scoped to `request.user` and the owner forced on create. Invoice PDFs with ReportLab, monthly and yearly spend aggregated in the database with `TruncMonth`/`TruncYear` instead of summed in Python. |
 | **[E-Commerce API](https://github.com/Momen-elagamy/eshop)** | Django, DRF | Cart totals computed in `Decimal` rather than float, and every cart mutation scoped to the owner's cart so one user cannot edit another's items. |
-| **[Library Management Website](https://github.com/Momen-elagamy/Library_manger)** | Django | Borrowing flow that refuses an unavailable book and stamps a two-week return date, with staff seeing all loans and a regular user only their own. |
+| **[Library Management Website](https://github.com/Momen-elagamy/library-manager)** | Django | Borrowing flow that refuses an unavailable book and stamps a two-week return date, with staff seeing all loans and a regular user only their own. |
 
 **ERP/CRM system** — Django/DRF, PostgreSQL, React · freelance, Dec 2025 – May 2026 · private repo. Sales, purchasing, inventory, pricing, expenses and reporting, delivered to run on the client's own machine instead of a hosted server.
 
