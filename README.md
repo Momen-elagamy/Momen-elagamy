@@ -2,10 +2,9 @@
 
 <h1 align="center">Hi 👋, I'm Momen Elagamy</h1>
 
-<h3 align="center">
-Full-Stack Developer · Python/Django &amp; FastAPI <br/>
-I build Django and FastAPI services where correctness under concurrency matters, and write the tests that prove it.
-</h3>
+<h3 align="center">Full-Stack Developer · Python/Django &amp; FastAPI</h3>
+
+<p align="center">I build Django and FastAPI services where correctness under concurrency matters, and write the tests that prove it.</p>
 
 ---
 
@@ -33,7 +32,7 @@ I build Django and FastAPI services where correctness under concurrency matters,
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,mysql,redis,docker,git,github,githubactions,linux,js,react,tailwind,html,css" alt="Python, Django, FastAPI, PostgreSQL, MySQL, Redis, Docker, Git, GitHub, GitHub Actions, Linux, JavaScript, React, Tailwind CSS, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,mysql,redis,docker,git,github,githubactions,linux,js,react,tailwind,html,css&perline=8" alt="Python, Django, FastAPI, PostgreSQL, MySQL, Redis, Docker, Git, GitHub, GitHub Actions, Linux, JavaScript, React, Tailwind CSS, HTML, CSS" />
 </p>
 
 ---
@@ -41,8 +40,8 @@ I build Django and FastAPI services where correctness under concurrency matters,
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Momen-elagamy&show_icons=true&hide_rank=true&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Momen-elagamy&layout=compact&theme=github_dark" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Momen-elagamy&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark&custom_title=Momen%20Elagamy%27s%20GitHub%20Stats" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Momen-elagamy&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
 </p>
 
 ---
