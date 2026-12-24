@@ -1,47 +1,53 @@
-<div align="center">
+<img src="banner.svg" width="100%" alt="Momen Elagamy — Full-Stack Developer, Python/Django and FastAPI" />
 
-# Momen Elagamy
+<h1 align="center">Hi 👋, I'm Momen Elagamy</h1>
 
-**Python backend developer · Django · DRF · PostgreSQL**
+<h3 align="center">
+Full-Stack Developer · Python/Django &amp; FastAPI <br/>
+I build Django and FastAPI services where correctness under concurrency matters, and write the tests that prove it.
+</h3>
 
-I build Django/DRF services where correctness under concurrency matters, and write the tests that prove it: row-locked bookings and wallet debits, tokens invalidated on password change, permission checks that fail loudly.
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1400&color=9B85FF&center=true&vCenter=true&width=560&lines=Django+%2F+DRF+APIs+that+hold+under+concurrency;Row-locked+reservations+and+wallet+debits;Tests+that+prove+it%2C+not+just+claims" alt="">
+## 👨‍💻 About Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-momen--elagamy.pages.dev-7C5CF5?style=flat-square)](https://momen-elagamy.pages.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Momen%20Elagamy-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/momen-elagamy-867192223)
-[![Email](https://img.shields.io/badge/Email-momenelagamy12%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:momenelagamy12@gmail.com)
+- 🔭 Currently building **[Dokkan](https://github.com/Momen-elagamy/catalog-mcp)** — an Arabic-first shop catalogue with an AI assistant over it, FastAPI and React, live at [catalog-mcp-xi.vercel.app](https://catalog-mcp-xi.vercel.app)
+- 💬 Ask me about **Django ORM concurrency, DRF permissions, FastAPI, and Arabic/RTL front ends**
+- 📍 Based in Egypt, open to backend and full-stack roles
+- 📫 Email **[momenelagamy12@gmail.com](mailto:momenelagamy12@gmail.com)**
+- 📄 [Download my CV](https://momen-elagamy.pages.dev/assets/Momen-Elagamy-CV.pdf?v=54)
+- 🌐 Portfolio **[momen-elagamy.pages.dev](https://momen-elagamy.pages.dev/)**
 
-</div>
+---
 
-## Stack
+## 🌐 Connect With Me
 
-**Backend**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django%20REST-A30000?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Channels](https://img.shields.io/badge/Django%20Channels-092E20?style=flat-square&logo=django&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+<p align="center">
+  <a href="https://linkedin.com/in/momen-elagamy-867192223"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:momenelagamy12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+  <a href="https://github.com/Momen-elagamy"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+</p>
 
-**Data**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+---
 
-**Auth and testing**  
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+## 🛠️ Tech Stack
 
-**Tooling**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,mysql,redis,docker,git,github,githubactions,linux,js,react,tailwind,html,css" alt="Python, Django, FastAPI, PostgreSQL, MySQL, Redis, Docker, Git, GitHub, GitHub Actions, Linux, JavaScript, React, Tailwind CSS, HTML, CSS" />
+</p>
 
-## Selected work
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Momen-elagamy&show_icons=true&hide_rank=true&theme=github_dark" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Momen-elagamy&layout=compact&theme=github_dark" alt="Most used languages" />
+</p>
+
+---
+
+## 🚀 Selected work
 
 | Project | Stack | What is interesting in it |
 | --- | --- | --- |
@@ -57,16 +63,10 @@ I build Django/DRF services where correctness under concurrency matters, and wri
 
 **CareLink** — Supabase, PostgreSQL, React · graduation project. I built the Supabase backend and the React web front end; teammates built the Flutter app.
 
-## Languages in my public repos
-
-<div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Momen-elagamy&layout=compact&langs_count=6&bg_color=0D0D0F&border_color=232329&title_color=9B85FF&text_color=E4E4E7" alt="Top languages">
-
-</div>
+---
 
 ## Now
 
 - Software Engineering graduate, Mansoura University (2026).
 - Six months of commercial freelance backend work on an ERP/CRM system.
-- Open to backend roles and freelance Django work: [momenelagamy12@gmail.com](mailto:momenelagamy12@gmail.com)
+- Open to backend and full-stack roles, and freelance Django work: [momenelagamy12@gmail.com](mailto:momenelagamy12@gmail.com)
