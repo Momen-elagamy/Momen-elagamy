@@ -40,8 +40,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Momen-elagamy&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark&custom_title=Momen%20Elagamy%27s%20GitHub%20Stats" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Momen-elagamy&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Momen-elagamy&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
 </p>
 
 ---
