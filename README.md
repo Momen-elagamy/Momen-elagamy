@@ -12,7 +12,7 @@
 
 - 🔭 Currently building **[Dokkan](https://github.com/Momen-elagamy/catalog-mcp)** — an Arabic-first shop catalogue with an AI assistant over it, FastAPI and React, live at [catalog-mcp-xi.vercel.app](https://catalog-mcp-xi.vercel.app)
 - 💬 Ask me about **Django ORM concurrency, DRF permissions, FastAPI, and Arabic/RTL front ends**
-- 📍 Based in Egypt, open to backend and full-stack roles
+- 📍 Based in Cairo, Egypt, open to backend and full-stack roles
 - 📫 Email **[momenelagamy12@gmail.com](mailto:momenelagamy12@gmail.com)**
 - 📄 [Download my CV](https://momen-elagamy.pages.dev/assets/Momen-Elagamy-CV.pdf?v=54)
 - 🌐 Portfolio **[momen-elagamy.pages.dev](https://momen-elagamy.pages.dev/)**
